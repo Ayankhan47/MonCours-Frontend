@@ -1,0 +1,528 @@
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  animation: login-fade-in 0.6s ease both;
+}
+
+.register-layout .register-card > .welcome-icon,
+.register-layout .register-card > .secure-login {
+  display: none;
+}
+
+.register-layout .image-wrapper {
+  margin-top: 28px;
+}
+
+.register-layout .slider {
+  height: 210px;
+}
+
+.register-compact-brand {
+  display: none;
+}
+
+.register-heading {
+  margin-bottom: 24px;
+}
+
+.register-heading h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1.3px;
+}
+
+.register-heading p {
+  margin: 10px 0 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.register-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 14px;
+  row-gap: 0;
+}
+
+.register-password,
+.gender-fieldset,
+.register-role,
+.terms-acceptance,
+.register-message,
+.register-submit {
+  grid-column: 1 / -1;
+}
+
+.register-form .input-group {
+  margin-bottom: 16px;
+}
+
+.gender-fieldset {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+}
+
+.gender-fieldset legend,
+.register-role-label {
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gender-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.gender-option {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 11px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-white);
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.gender-option.selected {
+  border-color: #c9a84f;
+  background: #fffbf0;
+  color: var(--color-primary);
+}
+
+.gender-option input {
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: var(--color-primary);
+}
+
+.register-role {
+  margin-bottom: 16px;
+}
+
+.terms-acceptance {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.terms-acceptance input {
+  flex: 0 0 auto;
+  margin: 2px 0 0;
+  accent-color: var(--color-primary);
+}
+
+.terms-acceptance a {
+  color: #94721e;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.terms-acceptance a:hover {
+  text-decoration: underline;
+}
+
+.register-role-label {
+  display: block;
+}
+
+.role-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.role-options button {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-white);
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.role-options button.active {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.register-submit {
+  margin-top: 0;
+}
+
+.register-message {
+  margin: 16px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.register-message.success {
+  color: var(--color-sage-dark);
+}
+
+.register-message.error {
+  color: #c0392b;
+}
+
+.register-footer {
+  margin-top: 16px;
+}
+
+@media (max-width: 480px) {
+  .register-heading h2 {
+    font-size: 27px;
+  }
+
+  .gender-options {
+    gap: 7px;
+  }
+
+  .gender-option {
+    padding: 8px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .register-layout .left-section {
+    display: none;
+  }
+
+  .register-layout .right-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px 20px;
+  }
+
+  .register-card {
+    max-width: 620px;
+  }
+
+  .register-compact-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 15px;
+  }
+
+  .register-compact-brand > span {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  .register-layout .welcome-icon {
+    display: none;
+  }
+
+  .register-heading {
+    margin-bottom: 12px;
+  }
+
+  .register-heading h2 {
+    font-size: 25px;
+  }
+
+  .register-heading p {
+    margin-top: 5px;
+    font-size: 11px;
+  }
+
+  .register-form .input-group {
+    margin-bottom: 8px;
+  }
+
+  .register-form .input-group > label {
+    margin-bottom: 6px;
+    font-size: 11px;
+  }
+
+  .register-form .input-group input {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .gender-fieldset {
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .gender-fieldset legend,
+  .register-role-label {
+    margin-bottom: 6px;
+    font-size: 11px;
+  }
+
+  .gender-options {
+    gap: 6px;
+  }
+
+  .gender-option {
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .register-role {
+    margin-bottom: 12px;
+  }
+
+  .terms-acceptance {
+    margin-bottom: 10px;
+    font-size: 10px;
+  }
+
+  .role-options {
+    gap: 8px;
+  }
+
+  .role-options button {
+    min-height: 38px;
+    padding: 8px 10px;
+  }
+
+  .register-footer {
+    margin-top: 12px;
+  }
+
+  .register-layout .secure-login {
+    display: none;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 800px) {
+  .register-form {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+
+  .register-name,
+  .register-email,
+  .register-password {
+    grid-column: span 1;
+  }
+
+  .gender-fieldset,
+  .register-role,
+  .register-message,
+  .register-submit {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-height: 520px) {
+  .register-layout .right-section {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .register-compact-brand {
+    margin-bottom: 5px;
+  }
+
+  .register-heading {
+    margin-bottom: 8px;
+  }
+
+  .register-form .input-group {
+    margin-bottom: 5px;
+  }
+
+  .gender-fieldset {
+    margin-bottom: 6px;
+  }
+
+  .register-role {
+    margin-bottom: 8px;
+  }
+
+  .terms-acceptance {
+    margin-bottom: 5px;
+  }
+
+  .register-footer {
+    margin-top: 8px;
+  }
+}
+
+@media (min-width: 801px) and (max-height: 700px) {
+  .register-layout .left-section {
+    display: none;
+  }
+
+  .register-layout .right-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 12px 28px;
+  }
+
+  .register-card {
+    max-width: 860px;
+  }
+
+  .register-compact-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 15px;
+  }
+
+  .register-compact-brand > span {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  .register-form {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+
+  .register-name,
+  .register-email,
+  .register-password {
+    grid-column: span 1;
+  }
+
+  .gender-fieldset,
+  .register-role,
+  .register-message,
+  .register-submit {
+    grid-column: 1 / -1;
+  }
+
+  .register-heading {
+    margin-bottom: 12px;
+  }
+
+  .register-form .input-group {
+    margin-bottom: 8px;
+  }
+
+  .gender-fieldset {
+    margin-bottom: 10px;
+  }
+
+  .register-role {
+    margin-bottom: 12px;
+  }
+
+  .terms-acceptance {
+    margin-bottom: 10px;
+  }
+
+  .register-footer {
+    margin-top: 12px;
+  }
+}
+
+@media (max-height: 520px) {
+  .register-layout .right-section {
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+
+  .register-compact-brand {
+    margin-bottom: 4px;
+  }
+
+  .register-heading {
+    margin-bottom: 6px;
+  }
+
+  .register-heading h2 {
+    font-size: 22px;
+  }
+
+  .register-heading p {
+    margin-top: 3px;
+  }
+
+  .register-form .input-group {
+    margin-bottom: 4px;
+  }
+
+  .register-form .input-group > label {
+    margin-bottom: 4px;
+  }
+
+  .register-form .input-group input {
+    padding: 8px 10px;
+  }
+
+  .gender-fieldset {
+    gap: 4px;
+    margin-bottom: 5px;
+  }
+
+  .gender-fieldset legend,
+  .register-role-label {
+    margin-bottom: 4px;
+  }
+
+  .gender-options {
+    gap: 5px;
+  }
+
+  .gender-option {
+    min-height: 30px;
+    padding: 5px 8px;
+  }
+
+  .register-role {
+    margin-bottom: 6px;
+  }
+
+  .role-options button {
+    min-height: 34px;
+    padding: 6px 8px;
+  }
+
+  .register-footer {
+    margin-top: 6px;
+  }
+}

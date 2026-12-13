@@ -1,0 +1,37 @@
+:root {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #302600;
+  background: #fffbf0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-primary: #352800;
+  --color-primary-hover: #594514;
+  --color-cream: #fffbf0;
+  --color-light-cream: #fffdf5;
+  --color-yellow: #fff0b3;
+  --color-gold: #d9b85f;
+  --color-sage: #a5b99c;
+  --color-text: #302600;
+  --color-muted: #77735c;
+  --color-border: #e9e2cc;
+  --color-white: #fff;
+  --color-gold-light: #f6e9bb;
+  --color-sage-dark: #57956c;
+
+  --primary: var(--color-primary);
+  --primary-hover: var(--color-primary-hover);
+  --cream: var(--color-cream);
+  --light-cream: var(--color-light-cream);
+  --yellow: var(--color-yellow);
+  --gold: var(--color-gold);
+  --sage: var(--color-sage);
+  --text: var(--color-text);
+  --muted: var(--color-muted);
+  --border: var(--color-border);
+  --white: var(--color-white);
+  --gold-light: var(--color-gold-light);
+  --sage-dark: var(--color-sage-dark);
+}

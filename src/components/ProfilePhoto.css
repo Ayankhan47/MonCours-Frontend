@@ -1,0 +1,64 @@
+.profile-photo-control {
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.profile-photo-control--inline {
+  display: contents;
+}
+
+.profile-photo-avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  overflow: hidden;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.profile-photo-image {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.profile-photo-control--large .profile-photo-avatar {
+  width: 78px;
+  height: 78px;
+  flex-basis: 78px;
+}
+
+.profile-photo-change {
+  color: var(--primary, #96751f);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-photo-change input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.profile-photo-change:focus-within {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.profile-photo-error {
+  max-width: 180px;
+  color: #a23b32;
+  font-size: 10px;
+  line-height: 1.4;
+  text-align: center;
+}
